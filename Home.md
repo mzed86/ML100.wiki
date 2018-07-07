@@ -9,7 +9,16 @@ Day 1: Sat 7 July 12:30 - 13:30
 Stuff done:
 1) Setup this repo
 2) Do lesson 1 of fast.ai. 
--Setting up a dataset to do transfer learning
--Learn
+-Setting up a dataset to do transfer learning to identify Darth Vader vs Jedi
+-execute the lesson 1 python notebook on the new data
+-watch the lesson 1 video again
+
+Thoughts:
+I spent a lot of time sorting out my data set and not that much time learning. The model isn't great - it gets 80% accuracy but thats because the data had more Darth Vaders, and not enough Jedis.
+
+I think I need to spend a bit more time running through the code and understanding the learning parameters and the code for augmenting the data. I'll also try find more photos of Jedi to augment the dataset.
+
+
+
   
 
