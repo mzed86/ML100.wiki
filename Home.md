@@ -4,7 +4,7 @@ This is the repo to record the progress of the 100 days of machine learning chal
 
 See: https://gist.github.com/llSourcell/43194e486a92532bc343f7837b178eda
 
-Day 1: Sat 7 July 12:30 - 13:30
+Day 1: Sat 7 July 12:30 - 14:00
 
 Stuff done:
 1) Setup this repo
