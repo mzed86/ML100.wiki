@@ -18,6 +18,8 @@ I spent a lot of time sorting out my data set and not that much time learning. T
 
 I think I need to spend a bit more time running through the code and understanding the learning parameters and the code for augmenting the data. I'll also try find more photos of Jedi to augment the dataset.
 
+I'm also really bad at understanding git. Tomorrow I need to push my progress to this Repo somehow. 
+
 
 
   
