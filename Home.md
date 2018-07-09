@@ -20,7 +20,13 @@ I think I need to spend a bit more time running through the code and understandi
 
 I'm also really bad at understanding git. Tomorrow I need to push my progress to this Repo somehow. 
 
+**Day 2: Sunday 8 July 11:30 - 13:00**
 
+Stuff done:
+Today I watched fast.ai lesson 2. 
+
+Thoughts:
+Was mostly a recap of the previous session but provided a bit more detail on the process of applying transfer learning. I need to have a go at implementing some of the ideas in a workbook.
 
   
 
